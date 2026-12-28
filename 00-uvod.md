@@ -31,7 +31,7 @@ Zákon nie je členený na časti ani hlavy. Ustanovenia § 1 až § 25 sú zara
 
 ## Metóda
 
-Doslovné znenie zákona bolo prevzaté **strojovo z oficiálneho portálu Slov-Lex** (uložené HTML s kontrolným súčtom SHA-256) a jeho zhoda so zdrojom je overená automaticky; poznámky pod čiarou sú uvedené pri príslušných ustanoveniach. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Judikatúra nie je súčasťou tejto verzie** komentára; iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. Príklady uvedené vo výklade sú fiktívne a slúžia len na ilustráciu.
+Doslovné znenie zákona bolo prevzaté **strojovo z oficiálneho portálu Slov-Lex** (uložené HTML s kontrolným súčtom SHA-256) a jeho zhoda so zdrojom je overená automaticky; poznámky pod čiarou sú uvedené pri príslušných ustanoveniach. Výklad vznikol bez využitia komerčných právnych databáz, výlučne z textu zákona a jeho poznámok pod čiarou. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára; iné predpisy sa spomínajú len v rozsahu, v akom na ne odkazuje samotný zákon. Príklady uvedené vo výklade sú fiktívne a slúžia len na ilustráciu.
 
 ## Licencia a výhrada
 

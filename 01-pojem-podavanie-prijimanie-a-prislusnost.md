@@ -114,6 +114,12 @@ Odseky 3 až 5 upravujú následky. Podanie podľa odseku 1 písm. a), b), d), e
 
 Príklad: Účastník konania nazve svoje odvolanie proti neprávoplatnému rozhodnutiu stavebného úradu „sťažnosťou“ a doručí ho nadriadenému orgánu. Ten ho podľa odseku 5 do piatich pracovných dní postúpi úradu, ktorý rozhodnutie vydal, a podávateľa o tom upovedomí.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [1Sžz/10/2014](https://obcan.justice.sk/content/public/item/48e3f60d-2bff-41a9-835b-a98d62d90f40) — 24. 2. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-1Sžz-10-2014.md)
+  > „Tento záver podporuje aj text ustanovení § 4 ods. 1 a 2 zák. č. 9/2010, ktorý výslovne sťažnostné podanie v oblasti hospodárskej súťaže nezaraďuje medzi tie, ktoré by nebolo možné považovať za sťažnosť.“
+  *Poznámka:* Súd posudzoval, či sťažnosť podľa tohto zákona treba ako prostriedok nápravy využiť pred podaním žaloby aj v oblasti hospodárskej súťaže (úprava OSP). Rozhodnutie vychádza zo znenia § 4 ods. 1 pred doplnením písm. e) a f).
+
 ### § 5 — Podávanie sťažností
 
 **Znenie predpisu:**
@@ -161,6 +167,13 @@ Odseky 4 a 5 upravujú elektronickú sťažnosť. Tá musí byť autorizovaná p
 Odsek 6 výslovne napája nesplnenie náležitostí podľa odsekov 2, 4 a 5 na odloženie podľa § 6 ods. 1 písm. a). Odsek 7 ukladá orgánu povinnosť prijať sťažovateľa, ktorý prišiel osobne, a umožniť mu sťažnosť vyhotoviť; ak tomu bráni zdravotný stav, vyhotoví ju zamestnanec orgánu. Odsek 8 rieši doručovanie pri spoločnej sťažnosti viacerých osôb. Odsek 9 vyžaduje pri zastúpení písomné splnomocnenie s osvedčeným podpisom, s výnimkou zastúpenia advokátom; chýbajúce splnomocnenie vedie k odloženiu podľa § 6 ods. 1 písm. c). Odsek 10 napokon stanovuje, že sťažnosť adresovaná zamestnancovi alebo vedúcemu orgánu sa považuje za podanú orgánu samotnému.
 
 Príklad: Sťažovateľ pošle sťažnosť bežným e-mailom bez autorizácie. Ak ju do piatich pracovných dní nepotvrdí, orgán ju odloží; ak ju potvrdí listom s podpisom, lehota na vybavenie začne plynúť prvým pracovným dňom po doručení listu.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [6Ssk/111/2022](https://obcan.justice.sk/content/public/item/d8a25858-2f3d-4a03-804d-6e14a3b378a8) — 29. 5. 2024, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-6Ssk-111-2022.md)
+  > „Najvyšší správny súd preto konštatuje, že krajský súd napadnutým uznesením rozhodol správne, keď správnu žalobu odmietol a toto svoje odmietnutie odôvodnil slovami“
+  >
+  > „Podmienkou konania o žalobe proti nečinnosti orgánu verejnej správy je, že táto fyzická alebo právnická osoba vyčerpala zákonom ustanovený prostriedok nápravy proti nečinnosti, a to sťažnosť podľa § 5 zákona č. 9/2010 Z. z. o sťažnostiach alebo podnet na prokuratúre podľa § 31 zákona č. 153/2001 Z. z. o prokuratúre. Zákon ponecháva na voľbe účastníka konania, ktorý z uvedených prostriedkov nápravy využije. … V sťažnosti alebo v podnete prokurátorovi musí pritom byť výslovne namietaná nečinnosť orgánu verejnej správy, ktorá by mala byť odstránená v prípade ich dôvodnosti na základe opatrení prijatých podľa § 19 ods. 1 písm. i) zákona č. 9/2010 Z. z. o sťažnostiach alebo upozornením prokurátora podľa § 28 zákona č. 153/2001 Z. z. o zákona o prokuratúre.“
 
 ### § 6 — Odloženie sťažnosti
 

@@ -156,6 +156,16 @@ Oznámenie výsledku prešetrenia nie je rozhodnutím vydaným v správnom konan
 
 Príklad: Sťažnosť smerovala proti nevybaveniu žiadosti a proti nevhodnému správaniu zamestnanca. Ak sa preukáže len prvá výhrada, oznámenie uvedie výsledok oboch častí a sťažnosť ako celok vyhodnotí ako opodstatnenú.
 
+**Judikatúra (z miestnych zdrojov):**
+
+- *NSS SR* [4Svk/14/2025](https://obcan.justice.sk/content/public/item/de68407b-640b-462d-8746-710b9e467210) — 24. 4. 2025, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-4Svk-14-2025.md)
+  > „Sťažnosťou podľa zákona č. 9/2010 Z. z. nie je také podanie, ktoré podľa svojho obsahu má charakter vyjadrenia alebo názoru alebo návrhu.“
+  >
+  > „Podanie zo dňa 01.09.2023 nebolo sťažnosťou, preto žalovaný nebol povinný podanie vybaviť spôsobom podľa § 20 zákona č. 9/2010 Z. z. odoslaním písomného oznámenia výsledku prešetrenia sťažnosti sťažovateľovi s uvedením, či je sťažnosť opodstatnená alebo neopodstatnená. Táto skutočnosť (nezavinený správnym orgánom) bola dôvodom, prečo sťažovateľ nemohol správnemu súdu predložiť ustanovením § 246 ods. 2 SSP požadované oznámenie o výsledku prešetrenia sťažnosti podľa osobitného predpisu.“
+- *NS SR* [10Sžso/3/2014](https://obcan.justice.sk/content/public/item/3ba1bac6-7992-4c14-816f-f58a17812ae3) — 11. 2. 2015, rozsudok · [karta rozhodnutia](judikatura/NS-SR-10Sžso-3-2014.md)
+  > „V danej veci odvolací súd konštatuje, že písomnými listinami žalovaného … došlo na jednej strane k vybaveniu sťažnosti v zmysle § 20 ods. 1 zákona č. 9/2010 Z. z. o sťažnostiach, na ktorý sa Správny poriadok vzťahuje len vtedy, ak zákon o sťažnostiach tak ustanoví, pričom príslušný orgán verejnej správy pri prešetrovaní sťažnosti dospel k záveru, že sťažnosť sťažovateľa je neopodstatnená, pretože žalobca mal právo na odmietnutie poskytnutia zdravotnej starostlivosti sťažovateľovi.“
+  *Poznámka:* Súd rozlíšil vybavenie sťažnosti podľa tohto zákona od rozhodovania o správnom delikte poskytovateľa zdravotnej starostlivosti, na ktoré sa vzťahuje Správny poriadok.
+
 ### § 21 — Opakovaná sťažnosť a ďalšia opakovaná sťažnosť
 
 **Znenie predpisu:**
@@ -217,6 +227,14 @@ Odsek 4 viaže vybavenie na lehotu podľa § 13.
 Odsek 5 obmedzuje reťazenie týchto sťažností. Ďalšiu sťažnosť proti vybavovaniu sťažnosti, ktorá už bola vybavená podľa odseku 1, orgán odloží podľa § 6 ods. 1 písm. g) a sťažovateľa o tom písomne upovedomí. Zákon tu určuje aj príslušnosť na tento úkon obdobne ako v odseku 3.
 
 Príklad: Sťažnosť na postup referenta vybavil vedúci odboru ako splnomocnený zástupca prednostu. Sťažovateľ nesúhlasí s tým, že sa neprešetrila jedna z jeho výhrad. Jeho sťažnosť proti vybavovaniu vybaví prednosta, ak nie je s vecou spätý spôsobom podľa § 12; ďalšiu takúto sťažnosť už orgán odloží.
+
+**Judikatúra (z miestnych zdrojov):**
+
+- *NS SR* [3Sžz/3/2011](https://obcan.justice.sk/content/public/item/1bf39d3a-78a0-496f-a0f8-738fc577b3cb) — 3. 4. 2012, uznesenie · [karta rozhodnutia](judikatura/NS-SR-3Sžz-3-2011.md)
+  > „Vzhľadom k tomu, že navrhovateľ vyjadruje nesúhlas s vybavením jeho predchádzajúcej sťažnosti, ktorá je v súlade s vyššie citovaným ustanovením § 22 ods. 1 zákona č. 9/2010 Z.z. novou sťažnosťou proti postupu odporcu pri vybavovaní sťažnosti, najvyšší súd vo zvyšnej časti návrh navrhovateľa posúdil ako sťažnosť proti vybavovaniu sťažnosti podľa ustanovenia § 22 ods. 1 zákona č. 9/2010 Z.z. … na vybavenie ktorej je príslušný vedúci orgánu verejnej správy podľa § 22 ods. 3 veta prvá zákona č. 9/2010 Z.z. a preto ju postúpi odporcovi na vybavenie.“
+  *Poznámka:* Rozhodnutie vychádza zo staršieho znenia § 22 ods. 3; podľa súčasného znenia, ak predchádzajúcu sťažnosť vybavil vedúci orgánu verejnej správy, je príslušný najbližší nadriadený orgán.
+- *NSS SR* [5Sžk/19/2020](https://obcan.justice.sk/content/public/item/7660ef4c-7bfd-4209-8549-f9e2033eb9e7) — 18. 5. 2022, uznesenie · [karta rozhodnutia](judikatura/NSS-SR-5Sžk-19-2020.md)
+  > „V dôsledku toho tak napadnutý prípis žalovaného predstavuje len oznámenie výsledku prešetrenia sťažnosti v zmysle § 20, resp. § 22 zákona č. 9/2010 Z. z. Už najvyšší súd však vo svojej judikatúre k skôr účinnému § 244 ods. 1 a 3 Občianskeho súdneho poriadku dospel k záveru, že takéto oznámenie nemožno preskúmavať v správnom súdnictve (uznesenie sp. zn. 7 Sžso 11/2010, judikát R 85/2012). Tento názor vo výsledku zodpovedá aj právnej úprave obsiahnutej v Správnom súdnom poriadku, ako aj právnemu názoru vyslovenému v uznesení veľkého senátu.“
 
 ### § 23 — Kontrola vybavovania sťažností
 
